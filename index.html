@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Thibaud Eyraud | Code, sciences et IA</title>
+<style>
+:root{--bg:#070a16;--line:#27325f;--txt:#e8ecff;--mut:#a3acd1;--a:#5eead4;--b:#a78bfa;--mono:ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font:16px/1.65 system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;z-index:-1;opacity:.5}
+nav{position:sticky;top:0;background:#070a16ee;border-bottom:1px solid var(--line);display:flex;gap:18px;justify-content:center;flex-wrap:wrap;padding:12px;font:14px var(--mono);z-index:2}
+a{color:var(--a)}nav a{text-decoration:none}
+main{max-width:960px;margin:auto;padding:0 20px}
+header{min-height:80vh;display:flex;flex-direction:column;justify-content:center}
+.k{font:14px var(--mono);color:var(--a)}
+h1{font-size:clamp(2.6rem,9vw,5.5rem);line-height:1.15;padding-bottom:.08em;margin:12px 0;background:linear-gradient(90deg,var(--txt),var(--b),var(--a));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:1.7rem;margin-bottom:22px}h2 span{display:block;font:14px var(--mono);color:var(--b)}
+section{padding:60px 0;scroll-margin-top:50px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{border:1px solid var(--a);border-radius:8px;padding:11px 20px;text-decoration:none;font-weight:600}
+.btn.p{background:var(--a);color:#04201c}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}
+.card{background:#0f1530ee;border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:1.05rem;margin-bottom:8px;color:var(--a)}
+ul{padding-left:18px}
+pre{font:14px/1.8 var(--mono);white-space:pre-wrap;background:#0b1024;border:1px solid var(--line);border-radius:14px;padding:22px}
+pre i{color:var(--b);font-style:normal}pre b{color:var(--a);font-weight:400}
+footer{text-align:center;color:var(--mut);font-size:14px;padding:30px}
+</style>
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<nav><a href="#profil">profil</a><a href="#competences">compétences</a><a href="#sciences">sciences</a><a href="#parcours">parcours</a><a href="#contact">contact</a></nav>
+<main>
+<header>
+<p class="k">&gt; élève de seconde générale · Crolles, Isère</p>
+<h1>Thibaud<br>Eyraud</h1>
+<p style="font-size:1.25rem">Je code, je questionne, je cherche à comprendre.<br><span style="color:var(--mut)">Informatique · Intelligence artificielle · Sciences</span></p>
+<div class="btns"><a class="btn p" href="#contact">Me contacter</a><a class="btn" href="cv.pdf" download="CV_Thibaud_Eyraud.pdf">Télécharger mon CV (PDF)</a></div>
+</header>
+<section id="profil"><h2><span>01 // qui je suis</span>Profil</h2>
+<p>Élève de seconde générale, je m'intéresse particulièrement aux sciences, à l'informatique et aux nouvelles technologies. Je pratique la programmation depuis plusieurs années, ce qui a développé mon raisonnement logique, mon autonomie et ma rigueur.</p>
+<p style="margin:14px 0 24px">J'aime comprendre le fonctionnement des technologies que j'utilise. <strong>Je souhaite découvrir le fonctionnement d'une entreprise scientifique ou technologique.</strong></p>
+<pre><i>thibaud</i> = {
+  <b>"curiosité"</b>: "intellectuelle",
+  <b>"esprit"</b>: "logique et analytique",
+  <b>"apprentissage"</b>: "en autonomie",
+  <b>"méthode"</b>: ["persévérance", "rigueur", "recherche d'informations"],
+}</pre></section>
+<section id="competences"><h2><span>02 // ce que je sais faire</span>Compétences</h2><div class="grid">
+<div class="card"><h3>Programmation</h3><ul><li>Python : très bon niveau</li><li>C++ : niveau moyen</li><li>Java et JavaScript : bases</li></ul></div>
+<div class="card"><h3>Intelligence artificielle</h3><ul><li>Outils d'IA générative</li><li>Écosystèmes OpenAI, Anthropic et Google</li><li>Fonctionnement, capacités et limites des modèles</li><li>IA pour apprendre, analyser et développer</li></ul></div>
+<div class="card"><h3>Environnement</h3><ul><li>Développement logiciel</li><li>Documentation technique</li><li>Découverte de langages et d'outils</li></ul></div>
+<div class="card"><h3>Langues</h3><ul><li>Français : langue maternelle</li><li>Anglais : bon niveau, notamment à l'écrit et dans les domaines techniques</li></ul></div>
+</div></section>
+<section id="sciences"><h2><span>03 // ce qui me passionne</span>Sciences et recherche</h2><div class="grid">
+<div class="card"><h3>Particules et physique fondamentale</h3><p>Comprendre de quoi la matière est faite.</p></div>
+<div class="card"><h3>Astrophysique et gravitation</h3><p>Explorer les lois qui façonnent l'Univers.</p></div>
+<div class="card"><h3>Fusion nucléaire</h3><p>Suivre les recherches et les innovations scientifiques.</p></div>
+<div class="card"><h3>Technologies et IA</h3><p>Programmer, expérimenter et suivre leur évolution.</p></div>
+</div></section>
+<section id="parcours"><h2><span>04 // où je vais</span>Parcours</h2><div class="grid">
+<div class="card"><h3>En cours : seconde générale</h3><p>Spécialités envisagées : mathématiques, physique-chimie et anglais.</p></div>
+<div class="card"><h3>Objectif</h3><p>Des études scientifiques ou liées au développement informatique.</p></div>
+</div></section>
+<section id="contact"><h2><span>05 // échangeons</span>Contact</h2>
+<div class="card"><p>Je souhaite découvrir une entreprise scientifique ou technologique lors de mon stage de seconde. Contactez-moi :</p>
+<p style="margin-top:10px"><a id="mail" href="#contact">Activez JavaScript pour afficher l'adresse</a></p><p><a id="tel" href="#contact"></a></p></div></section>
+</main>
+<footer>Thibaud Eyraud · Crolles, Isère</footer>
+<script>
+const m=['thibaud.eyraud','gmail.com'].join('@'),l=document.getElementById('mail');l.textContent=m;l.href='mailto:'+m+'?subject=Stage de seconde';
+const t=['07','88','23','17','75'],q=document.getElementById('tel');q.textContent=t.join(' ');q.href='tel:+33'+t.join('').slice(1);
+const c=document.getElementById('c'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;let p=[];
+function size(){c.width=innerWidth;c.height=innerHeight;p=Array.from({length:Math.min(80,innerWidth/14)},()=>({x:Math.random()*c.width,y:Math.random()*c.height,u:(Math.random()-.5)*.3,v:(Math.random()-.5)*.3}))}
+function draw(){x.clearRect(0,0,c.width,c.height);p.forEach((a,i)=>{a.x=(a.x+a.u+c.width)%c.width;a.y=(a.y+a.v+c.height)%c.height;x.fillStyle='#5eead4';x.fillRect(a.x,a.y,2,2);for(const b of p.slice(i+1)){const d=Math.hypot(a.x-b.x,a.y-b.y);if(d<130){x.strokeStyle=`rgba(167,139,250,${1-d/130})`;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}});if(!still)requestAnimationFrame(draw)}
+addEventListener('resize',()=>{size();if(still)draw()});size();draw();
+</script>
+</body>
+</html>
